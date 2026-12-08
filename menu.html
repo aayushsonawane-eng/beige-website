@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E150E">
+<meta name="description" content="Dishes and drinks at Beige, with WhatsApp and Zomato ordering.">
+<title>Menu and order | Beige, student concept site</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Student concept by Aayush Sonawane, IIM Bangalore. Not Beige's official website.</p>
+<header class="top">
+  <a class="name" href="index.html">BEIGE</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">The space</a><a href="menu.html" aria-current="page">Menu and order</a><a href="visit.html">Reserve and visit</a></nav>
+</header>
+<main id="main">
+
+<section class="wrap lead"><h1>Plates and pours</h1><p>A selection from Beige's table. Add food to your order and send it on WhatsApp, or <a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore/menu">see the full menu and prices on Zomato</a>.</p></section>
+<section class="wrap">
+  <div class="filters" role="group" aria-label="Show">
+    <button aria-pressed="true" data-filter="all">Everything</button><button aria-pressed="false" data-filter="plates">Plates</button><button aria-pressed="false" data-filter="pizza">Pizza</button><button aria-pressed="false" data-filter="drinks">Drinks</button>
+  </div>
+  <div class="grid"><article class="dish" data-kind="plates"><img src="assets/img/falafel.jpg" width="708" height="753" alt="The falafel plate with hummus, pita and a dark cocktail" loading="lazy"><div><h3>Falafel with hummus</h3><p>Sesame falafel on hummus with beetroot, chopped salad and pita.</p><button class="add" data-item="Falafel with hummus">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="Glossy chilli-glazed pieces with peppers in a white bowl" loading="lazy"><div><h3>Chilli-glazed crispy plate</h3><p>Wok-tossed with peppers and onion, finished with microgreens.</p><button class="add" data-item="Chilli-glazed crispy plate">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/lotus.jpg" width="620" height="465" alt="Glazed lotus root slices topped with sesame" loading="lazy"><div><h3>Crispy lotus root</h3><p>Thin lotus root rounds in a sticky glaze with sesame.</p><button class="add" data-item="Crispy lotus root">Add to order</button></div></article><article class="dish" data-kind="pizza"><img src="assets/img/pizza.jpg" width="820" height="615" alt="A pizza on a wooden board with a small Beige flag" loading="lazy"><div><h3>Wood board pizza</h3><p>Blistered crust and melted cheese, served with greens.</p><button class="add" data-item="Wood board pizza">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/grilled.jpg" width="550" height="400" alt="Grilled chicken with mash and broccoli on a grey plate" loading="lazy"><div><h3>Grilled chicken and greens</h3><p>Char-grilled chicken with mash, broccoli and vegetables.</p><button class="add" data-item="Grilled chicken and greens">Add to order</button></div></article><article class="dish" data-kind="drinks"><img src="assets/img/amber.jpg" width="704" height="957" alt="An orange cocktail in a short glass beside a table lamp" loading="lazy"><div><h3>Amber sour</h3><p>A foam top and a charred citrus wheel.</p><p class="dinein">Served at the table only</p></div></article><article class="dish" data-kind="drinks"><img src="assets/img/coupe.jpg" width="560" height="1010" alt="A pale pink cocktail in a coupe beside a Beige lamp" loading="lazy"><div><h3>Rose coupe</h3><p>Pale and clear, over a large piece of ice.</p><p class="dinein">Served at the table only</p></div></article><article class="dish" data-kind="drinks"><img src="assets/img/dark-martini.jpg" width="726" height="900" alt="A dark cocktail with a pale foam top in a martini glass" loading="lazy"><div><h3>Coffee martini</h3><p>Dark, with a smooth crema-coloured top.</p><p class="dinein">Served at the table only</p></div></article></div>
+  <p class="small">Prices are confirmed by Beige when you order. About ₹3,500 for two without alcohol.</p>
+</section>
+
+</main>
+<footer>
+  <p class="giant" aria-hidden="true">BEIGE</p>
+  <div class="cols">
+    <div><h2>Find us</h2><p>Rooftop, Vanshree Towers,<br>Outer Ring Road, Marathahalli,<br>Bengaluru 560037</p><p><a href="https://www.google.com/maps/search/?api=1&query=Beige+Rooftop+Vanshree+Towers+Marathahalli+Bengaluru">Get directions</a></p></div>
+    <div><h2>Call Beige</h2><p><a href="tel:+919187057003">+91 91870 57003</a><br><a href="tel:+919187057006">+91 91870 57006</a></p></div>
+    <div><h2>Follow and order</h2><p><a href="https://www.instagram.com/beigebangalore/">Instagram</a><br><a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Zomato</a></p></div>
+    <div><h2>This project</h2><p>Student developer<br><a href="tel:+919405849774">+91 94058 49774</a></p></div>
+  </div>
+  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Dish and drink names describe the photographs and may differ from the menu. Details checked on 8 December 2026.</p>
+</footer>
+<button class="cart-btn" id="cartOpen" hidden>Your order <span id="count">0</span></button>
+<dialog id="cart" aria-labelledby="cartTitle">
+  <div class="cart-head"><h2 id="cartTitle">Your order</h2><button class="x" id="cartClose">Close</button></div>
+  <ul id="lines"></ul>
+  <p id="empty">Nothing added yet. <a href="menu.html">Choose from the menu</a>.</p>
+  <form id="order">
+    <label>Your name<input name="who" required autocomplete="name"></label>
+    <label>Note (optional)<textarea name="note" rows="2" placeholder="Pickup time, spice level, allergies"></textarea></label>
+    <label>Send on WhatsApp to<select name="to">
+<option value="919187057003">Beige, +91 91870 57003</option>
+<option value="919187057006">Beige, +91 91870 57006</option>
+<option value="919405849774">Student developer (demo), +91 94058 49774</option>
+</select></label>
+    <button class="btn">Open WhatsApp</button>
+    <a class="btn line" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener">Continue on Zomato</a>
+    <p class="small">This writes your request; you press send in WhatsApp. It is not a confirmed order. Beige confirms price and availability. Items are not carried over to Zomato.</p>
+  </form>
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
