@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E150E">
+<meta name="description" content="The rooftop, dining room and bar at Beige.">
+<title>The space | Beige, student concept site</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Student concept by Aayush Sonawane, IIM Bangalore. Not Beige's official website.</p>
+<header class="top">
+  <a class="name" href="index.html">BEIGE</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">The space</a><a href="menu.html">Menu and order</a><a href="visit.html">Reserve and visit</a></nav>
+</header>
+<main id="main">
+
+<section class="wrap lead"><h1>A canyon on a rooftop</h1><p>Beige is a restaurant, bar and lounge built around one palette: sand floors, tan rock, cream cushions, cane and wood, broken up by palms and pale green water.</p></section>
+<section class="wrap three">
+  <div><h2>The open deck</h2><p>Curved banquettes, stepped levels, a fountain channel and a white stair that climbs into the rocks.</p></div>
+  <div><h2>The covered room</h2><p>A draped fabric ceiling, rope screens and cane chairs, kept low and warm after dark.</p></div>
+  <div><h2>The bar</h2><p>Backlit shelves set against textured stone, with cocktails, wine and beer.</p></div>
+</section>
+<section class="wrap">
+  <div class="gallery"><button class="shot" data-full="assets/img/rooftop.jpg" aria-label="Enlarge: The rooftop from above"><img src="assets/img/rooftop.jpg" width="1206" height="1489" alt="The rooftop from above" loading="lazy"></button><button class="shot" data-full="assets/img/sunset.jpg" aria-label="Enlarge: Sunset over the rock arch"><img src="assets/img/sunset.jpg" width="1206" height="1380" alt="Sunset over the rock arch" loading="lazy"></button><button class="shot" data-full="assets/img/night-room.jpg" aria-label="Enlarge: The covered dining room at night"><img src="assets/img/night-room.jpg" width="736" height="975" alt="The covered dining room at night" loading="lazy"></button><button class="shot" data-full="assets/img/bar.jpg" aria-label="Enlarge: The lit wall of bottles at the bar"><img src="assets/img/bar.jpg" width="305" height="760" alt="The lit wall of bottles at the bar" loading="lazy"></button><button class="shot" data-full="assets/img/pizza-served.jpg" aria-label="Enlarge: Dinner service"><img src="assets/img/pizza-served.jpg" width="1206" height="1497" alt="Dinner service" loading="lazy"></button><button class="shot" data-full="assets/img/coupe.jpg" aria-label="Enlarge: A coupe by lamp light"><img src="assets/img/coupe.jpg" width="560" height="1010" alt="A coupe by lamp light" loading="lazy"></button><button class="shot" data-full="assets/img/falafel.jpg" aria-label="Enlarge: Lunch in the sun"><img src="assets/img/falafel.jpg" width="708" height="753" alt="Lunch in the sun" loading="lazy"></button><button class="shot" data-full="assets/img/amber.jpg" aria-label="Enlarge: Evening at the bar table"><img src="assets/img/amber.jpg" width="704" height="957" alt="Evening at the bar table" loading="lazy"></button><button class="shot" data-full="assets/img/chilli-plate.jpg" aria-label="Enlarge: A plate on warm wood"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="A plate on warm wood" loading="lazy"></button></div>
+</section>
+<section class="wrap three">
+  <div><h2>Good for</h2><p>Birthdays, dates, long lunches and team dinners near Outer Ring Road.</p></div>
+  <div><h2>On site</h2><p>Reservations, valet parking, free Wi-Fi and a smoking area.</p></div>
+  <div><h2>Seating</h2><p>Rooftop, indoor and outdoor tables.</p></div>
+</section>
+<dialog id="light" aria-label="Photo"><button class="x">Close</button><img alt=""></dialog>
+
+</main>
+<footer>
+  <p class="giant" aria-hidden="true">BEIGE</p>
+  <div class="cols">
+    <div><h2>Find us</h2><p>Rooftop, Vanshree Towers,<br>Outer Ring Road, Marathahalli,<br>Bengaluru 560037</p><p><a href="https://www.google.com/maps/search/?api=1&query=Beige+Rooftop+Vanshree+Towers+Marathahalli+Bengaluru">Get directions</a></p></div>
+    <div><h2>Call Beige</h2><p><a href="tel:+919187057003">+91 91870 57003</a><br><a href="tel:+919187057006">+91 91870 57006</a></p></div>
+    <div><h2>Follow and order</h2><p><a href="https://www.instagram.com/beigebangalore/">Instagram</a><br><a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Zomato</a></p></div>
+    <div><h2>This project</h2><p>Student developer<br><a href="tel:+919405849774">+91 94058 49774</a></p></div>
+  </div>
+  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Dish and drink names describe the photographs and may differ from the menu. Details checked on 8 December 2026.</p>
+</footer>
+<button class="cart-btn" id="cartOpen" hidden>Your order <span id="count">0</span></button>
+<dialog id="cart" aria-labelledby="cartTitle">
+  <div class="cart-head"><h2 id="cartTitle">Your order</h2><button class="x" id="cartClose">Close</button></div>
+  <ul id="lines"></ul>
+  <p id="empty">Nothing added yet. <a href="menu.html">Choose from the menu</a>.</p>
+  <form id="order">
+    <label>Your name<input name="who" required autocomplete="name"></label>
+    <label>Note (optional)<textarea name="note" rows="2" placeholder="Pickup time, spice level, allergies"></textarea></label>
+    <label>Send on WhatsApp to<select name="to">
+<option value="919187057003">Beige, +91 91870 57003</option>
+<option value="919187057006">Beige, +91 91870 57006</option>
+<option value="919405849774">Student developer (demo), +91 94058 49774</option>
+</select></label>
+    <button class="btn">Open WhatsApp</button>
+    <a class="btn line" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener">Continue on Zomato</a>
+    <p class="small">This writes your request; you press send in WhatsApp. It is not a confirmed order. Beige confirms price and availability. Items are not carried over to Zomato.</p>
+  </form>
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
