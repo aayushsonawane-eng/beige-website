@@ -5,27 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1E150E">
-<meta name="description" content="Dishes and drinks at Beige, with WhatsApp and Zomato ordering.">
+<meta name="description" content="Food and cocktails at Beige, with WhatsApp and Zomato ordering.">
 <title>Menu and order | Beige, student concept site</title>
 <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body class="">
+
 <a class="skip" href="#main">Skip to content</a>
-<p class="notice">Student concept by Aayush Sonawane, IIM Bangalore. Not Beige's official website.</p>
 <header class="top">
   <a class="name" href="index.html">BEIGE</a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">The space</a><a href="menu.html" aria-current="page">Menu and order</a><a href="visit.html">Reserve and visit</a></nav>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">The space</a><a href="menu.html" aria-current="page">Menu and order</a><a href="visit.html">Reserve and visit</a><a class="order-now" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" data-order>Order now</a></nav>
 </header>
 <main id="main">
 
-<section class="wrap lead"><h1>Plates and pours</h1><p>A selection from Beige's table. Add food to your order and send it on WhatsApp, or <a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore/menu">see the full menu and prices on Zomato</a>.</p></section>
+<section class="wrap lead"><h1>Plates and pours</h1><p>Add food to your order and send it on WhatsApp, or <a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore/menu">see the full menu and prices on Zomato</a>. Cocktails are served at the table.</p></section>
 <section class="wrap">
   <div class="filters" role="group" aria-label="Show">
-    <button aria-pressed="true" data-filter="all">Everything</button><button aria-pressed="false" data-filter="plates">Plates</button><button aria-pressed="false" data-filter="pizza">Pizza</button><button aria-pressed="false" data-filter="drinks">Drinks</button>
+    <button aria-pressed="true" data-filter="all">Everything</button><button aria-pressed="false" data-filter="food">Food</button><button aria-pressed="false" data-filter="drinks">Beverages</button>
   </div>
-  <div class="grid"><article class="dish" data-kind="plates"><img src="assets/img/falafel.jpg" width="708" height="753" alt="The falafel plate with hummus, pita and a dark cocktail" loading="lazy"><div><h3>Falafel with hummus</h3><p>Sesame falafel on hummus with beetroot, chopped salad and pita.</p><button class="add" data-item="Falafel with hummus">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="Glossy chilli-glazed pieces with peppers in a white bowl" loading="lazy"><div><h3>Chilli-glazed crispy plate</h3><p>Wok-tossed with peppers and onion, finished with microgreens.</p><button class="add" data-item="Chilli-glazed crispy plate">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/lotus.jpg" width="620" height="465" alt="Glazed lotus root slices topped with sesame" loading="lazy"><div><h3>Crispy lotus root</h3><p>Thin lotus root rounds in a sticky glaze with sesame.</p><button class="add" data-item="Crispy lotus root">Add to order</button></div></article><article class="dish" data-kind="pizza"><img src="assets/img/pizza.jpg" width="820" height="615" alt="A pizza on a wooden board with a small Beige flag" loading="lazy"><div><h3>Wood board pizza</h3><p>Blistered crust and melted cheese, served with greens.</p><button class="add" data-item="Wood board pizza">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/grilled.jpg" width="550" height="400" alt="Grilled chicken with mash and broccoli on a grey plate" loading="lazy"><div><h3>Grilled chicken and greens</h3><p>Char-grilled chicken with mash, broccoli and vegetables.</p><button class="add" data-item="Grilled chicken and greens">Add to order</button></div></article><article class="dish" data-kind="drinks"><img src="assets/img/amber.jpg" width="704" height="957" alt="An orange cocktail in a short glass beside a table lamp" loading="lazy"><div><h3>Amber sour</h3><p>A foam top and a charred citrus wheel.</p><p class="dinein">Served at the table only</p></div></article><article class="dish" data-kind="drinks"><img src="assets/img/coupe.jpg" width="560" height="1010" alt="A pale pink cocktail in a coupe beside a Beige lamp" loading="lazy"><div><h3>Rose coupe</h3><p>Pale and clear, over a large piece of ice.</p><p class="dinein">Served at the table only</p></div></article><article class="dish" data-kind="drinks"><img src="assets/img/dark-martini.jpg" width="726" height="900" alt="A dark cocktail with a pale foam top in a martini glass" loading="lazy"><div><h3>Coffee martini</h3><p>Dark, with a smooth crema-coloured top.</p><p class="dinein">Served at the table only</p></div></article></div>
-  <p class="small">Prices are confirmed by Beige when you order. About ₹3,500 for two without alcohol.</p>
+  <div data-kind="food">
+    <h2>Food</h2>
+    <div class="grid"><article class="dish"><img src="assets/img/falafel.jpg" width="708" height="753" alt="The falafel plate with hummus, pita and a dark cocktail" loading="lazy"><div><h3>Falafel with hummus</h3><p>Sesame falafel on hummus with beetroot, chopped salad and pita.</p><button class="add" data-item="Falafel with hummus">Add to order</button></div></article><article class="dish"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="Glossy chilli-glazed pieces with peppers in a white bowl" loading="lazy"><div><h3>Chilli-glazed crispy plate</h3><p>Wok-tossed with peppers and onion, finished with microgreens.</p><button class="add" data-item="Chilli-glazed crispy plate">Add to order</button></div></article><article class="dish"><img src="assets/img/pizza.jpg" width="820" height="615" alt="A pizza on a wooden board with a small Beige flag" loading="lazy"><div><h3>Wood board pizza</h3><p>Blistered crust and melted cheese, served with greens.</p><button class="add" data-item="Wood board pizza">Add to order</button></div></article><article class="dish"><img src="assets/img/grilled.jpg" width="550" height="400" alt="Grilled chicken with mash and broccoli on a grey plate" loading="lazy"><div><h3>Grilled chicken and greens</h3><p>Char-grilled chicken with mash, broccoli and vegetables.</p><button class="add" data-item="Grilled chicken and greens">Add to order</button></div></article></div>
+    <p class="small">Prices are confirmed by Beige when you order. About ₹3,500 for two without alcohol.</p>
+  </div>
+  <div data-kind="drinks" class="bev">
+    <h2>Beverages</h2>
+    <div class="pours">
+      <figure><img src="assets/img/royale.jpg" width="1180" height="1356" alt="A tall golden cocktail topped with peach pearls beside the water" loading="lazy"><figcaption>The Royale Stone</figcaption></figure>
+      <figure><img src="assets/img/cloud.jpg" width="1180" height="1353" alt="A pale blue cocktail with a cone of blue cotton candy at sunset" loading="lazy"><figcaption>Clouded Long Island</figcaption></figure>
+      <figure><img src="assets/img/sky-coupe.jpg" width="1180" height="1355" alt="A hand raising a coupe against the sky between the rocks" loading="lazy"><figcaption>Up among the rocks</figcaption></figure>
+    </div>
+    <h3>Signature cocktails</h3>
+    <ul class="carte"><li><h4>Cheesecake</h4><p>A creamy, dessert-style cocktail with rum, vermouth, strawberry and vanilla notes</p></li><li><h4>Citrus Glaze</h4><p>A modern bourbon cocktail with aperol, grapefruit brightness and silky foam</p></li><li><h4>Maggi &amp; Mountains</h4></li><li><h4>Velvet Blush</h4><p>A vibrant gin cocktail with raspberry, citrus super juice and berry foam</p></li><li><h4>Zero Degree Martini</h4><p>A smooth and aromatic gin cocktail lifted with lychee sweetness</p></li><li><h4>Tiramisu Latte</h4><p>A rich coffee cocktail blending vodka, cold brew, coffee liqueur and Baileys</p></li><li><h4>Dessert Moonlight</h4><p>A colour-changing gin and tonic infused with blue pea flower and elderflower</p></li><li><h4>Just Jamun</h4><p>A bold gin highball with jamun, ginger, kaffir lime and citrus sparkle</p></li><li><h4>The Royale Stone</h4><p>A smoky whisky cocktail with jasmine-peach notes, fizzy texture and peach caviar</p></li><li><h4>Beige Picante</h4><p>A spicy-tropical tequila cocktail with jalapeño heat and passion fruit freshness</p></li><li><h4>Coffee &amp; Cigarettes</h4><p>A smoky mezcal drink with deep coffee, chocolate bitters and aromatic smoke</p></li><li><h4>Clouded Long Island</h4><p>A playful, multi-spirit cocktail with citrus, kombucha and a touch of cotton candy</p></li></ul>
+    <h3>Classic cocktails</h3>
+    <ul class="carte"><li><h4>Mojito</h4><p>White rum, mint, lime, sugar and soda</p></li><li><h4>Daiquiri</h4><p>A Cuban classic blending white rum, citrus and sugar</p></li><li><h4>Margarita</h4><p>Tequila with orange curaçao and lime, finished with a salted rim</p></li><li><h4>Martini</h4></li><li><h4>Whiskey Sour</h4><p>Bourbon, citrus, sugar and silky egg white</p></li><li><h4>Bloody Mary</h4><p>Vodka, house spice mix and a lemon finish</p></li><li><h4>Old Fashioned</h4><p>Bourbon, sugar and aromatic bitters</p></li><li><h4>Negroni</h4><p>A bittersweet classic of gin and sweet vermouth</p></li></ul>
+    <p class="small">Served at the table to guests of legal drinking age. Ask the team for today's availability and prices.</p>
+  </div>
 </section>
 
 </main>
@@ -37,7 +54,7 @@
     <div><h2>Follow and order</h2><p><a href="https://www.instagram.com/beigebangalore/">Instagram</a><br><a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Zomato</a></p></div>
     <div><h2>This project</h2><p>Student developer<br><a href="tel:+919405849774">+91 94058 49774</a></p></div>
   </div>
-  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Dish and drink names describe the photographs and may differ from the menu. Details checked on 8 December 2026.</p>
+  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Food names describe the photographs. Cocktail names and descriptions follow a menu listing and may change. Details checked on 8 December 2026.</p>
 </footer>
 <button class="cart-btn" id="cartOpen" hidden>Your order <span id="count">0</span></button>
 <dialog id="cart" aria-labelledby="cartTitle">
@@ -56,6 +73,17 @@
     <a class="btn line" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener">Continue on Zomato</a>
     <p class="small">This writes your request; you press send in WhatsApp. It is not a confirmed order. Beige confirms price and availability. Items are not carried over to Zomato.</p>
   </form>
+</dialog>
+<p class="concept">Student concept, not Beige's official site</p>
+<dialog id="chooser" aria-labelledby="chooseTitle">
+  <button class="x" data-close>Close</button>
+  <h2 id="chooseTitle">Order from Beige</h2>
+  <p>Zomato and Swiggy open in their app if you have it, or in your browser.</p>
+  <a class="choice" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener"><b>Zomato</b><span>Menu, offers and booking</span></a>
+  <a class="choice" href="https://www.swiggy.com/restaurants/beige-marathahalli-bangalore-1321868/dineout" target="_blank" rel="noopener"><b>Swiggy Dineout</b><span>Offers and bill payment</span></a>
+  <a class="choice" href="menu.html"><b>WhatsApp</b><span>Pick dishes and send your request</span></a>
+  <a class="choice" href="tel:+919187057003"><b>Call</b><span>+91 91870 57003</span></a>
+  <p class="small">Get the apps for Android: <a href="https://play.google.com/store/apps/details?id=com.application.zomato" target="_blank" rel="noopener">Zomato</a> or <a href="https://play.google.com/store/apps/details?id=in.swiggy.android" target="_blank" rel="noopener">Swiggy</a>. Whether delivery is offered depends on each listing.</p>
 </dialog>
 <script src="js/main.js"></script>
 </body>

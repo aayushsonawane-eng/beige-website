@@ -8,23 +8,33 @@
 <meta name="description" content="Beige is a rooftop restaurant and bar in Marathahalli, Bengaluru.">
 <title>Rooftop dining in Marathahalli | Beige, student concept site</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="assets/img/hero-4k.webp" media="(min-width: 2000px)">
+<script>try{if(!sessionStorage.getItem('beige-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('show-intro')}catch(e){}</script>
 </head>
 <body class="home">
+<div class="splash" id="splash">
+  <svg viewBox="0 0 200 260" aria-hidden="true"><path d="M20 250V100a80 80 0 0 1 160 0v150" pathLength="1"/></svg>
+  <p class="word" aria-label="Beige"><span>B</span><span>E</span><span>I</span><span>G</span><span>E</span></p>
+  <p class="tag">Luxury, poured in shades of beige</p>
+  <button type="button" id="skip">Skip</button>
+</div>
 <a class="skip" href="#main">Skip to content</a>
-<p class="notice">Student concept by Aayush Sonawane, IIM Bangalore. Not Beige's official website.</p>
 <header class="top">
   <a class="name" href="index.html">BEIGE</a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">The space</a><a href="menu.html">Menu and order</a><a href="visit.html">Reserve and visit</a></nav>
+  <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">The space</a><a href="menu.html">Menu and order</a><a href="visit.html">Reserve and visit</a><a class="order-now" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" data-order>Order now</a></nav>
 </header>
 <main id="main">
 
 <section class="hero">
-  <img src="assets/img/rooftop.jpg" width="1206" height="1489" alt="Beige's rooftop: tall rock formations, a stone arch, curved white sofas, rattan chairs and a fountain pool" fetchpriority="high">
+  <picture class="hero-bg">
+    <source media="(max-width: 700px)" srcset="assets/img/hero-mobile.webp">
+    <img src="assets/img/hero-4k.webp" srcset="assets/img/hero-2k.webp 1920w, assets/img/hero-4k.webp 3840w" sizes="100vw" width="3840" height="2600" alt="Beige's rooftop at dusk: a lit rock arch, torches, a white bridge, tables and glowing pools under a deep blue sky" fetchpriority="high">
+  </picture>
   <div class="hero-text">
     <h1>Above the city, among stone and water</h1>
     <p>A rooftop restaurant and bar on Outer Ring Road, Marathahalli.</p>
-    <p class="actions"><a class="btn light" href="visit.html#book">Reserve a table</a><a class="btn glass" href="menu.html">Order food</a></p>
+    <p class="actions"><a class="btn light" href="visit.html#book">Reserve a table</a><a class="btn glass" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" data-order>Order food</a></p>
     <p class="status" data-status>Open daily from 12 noon</p>
   </div>
 </section>
@@ -42,13 +52,21 @@
   <div><p class="time">Around sunset</p><h2>The rocks turn gold</h2><p>The sky goes peach and the stone catches it. This is the table people photograph before they eat.</p><a class="more" href="about.html">Walk through the space</a></div>
 </section>
 <section class="chapter night">
-  <div class="arch"><img src="assets/img/pizza-served.jpg" width="1206" height="1497" alt="A pizza being set down on a lamp-lit table by a server in a Beige apron" loading="lazy"></div>
-  <div><p class="time">Until late</p><h2>Lamp light and the bar</h2><p>Linen lamps on every table, pizza on wooden boards and a glowing wall of bottles behind the bar.</p><a class="more" href="visit.html#book">Reserve for tonight</a></div>
+  <div class="arch"><img src="assets/img/ice-seal.jpg" width="1180" height="1356" alt="A clear ice cube stamped with the Beige monogram held beside a pink cocktail" loading="lazy"></div>
+  <div><p class="time">Until late</p><h2>Lamp light and the bar</h2><p>Linen lamps on every table, a glowing wall of bottles and ice stamped with the house mark.</p><a class="more" href="visit.html#book">Reserve for tonight</a></div>
 </section>
+
+<section class="turn">
+  <div class="head"><h2>Turn the room</h2><p>Drag or use the buttons.</p></div>
+  <div class="ring-view" data-ring><div class="ring"><figure style="--i:0"><img src="assets/img/night-deck.jpg" width="1200" height="1500" alt="The deck at dusk" loading="lazy"><figcaption>The deck at dusk</figcaption></figure><figure style="--i:1"><img src="assets/img/cloud.jpg" width="1180" height="1353" alt="Clouded Long Island" loading="lazy"><figcaption>Clouded Long Island</figcaption></figure><figure style="--i:2"><img src="assets/img/sunset.jpg" width="1206" height="1380" alt="Sunset table" loading="lazy"><figcaption>Sunset table</figcaption></figure><figure style="--i:3"><img src="assets/img/beige-wall.jpg" width="1180" height="1353" alt="At the Beige wall" loading="lazy"><figcaption>At the Beige wall</figcaption></figure><figure style="--i:4"><img src="assets/img/cave-bar.jpg" width="1180" height="1356" alt="The bar" loading="lazy"><figcaption>The bar</figcaption></figure><figure style="--i:5"><img src="assets/img/sky-coupe.jpg" width="1180" height="1355" alt="Up among the rocks" loading="lazy"><figcaption>Up among the rocks</figcaption></figure><figure style="--i:6"><img src="assets/img/rooftop.jpg" width="1206" height="1489" alt="The deck" loading="lazy"><figcaption>The deck</figcaption></figure><figure style="--i:7"><img src="assets/img/chilli-pour.jpg" width="1180" height="1357" alt="From the kitchen" loading="lazy"><figcaption>From the kitchen</figcaption></figure></div></div>
+  <p class="ring-controls"><button data-turn="-1">Previous</button><button data-pause aria-pressed="false">Pause</button><button data-turn="1">Next</button></p>
+</section>
+
+
 
 <section class="wrap">
   <div class="head"><h2>On the table</h2><a href="menu.html">Full guide and ordering</a></div>
-  <div class="grid"><article class="dish" data-kind="plates"><img src="assets/img/falafel.jpg" width="708" height="753" alt="The falafel plate with hummus, pita and a dark cocktail" loading="lazy"><div><h3>Falafel with hummus</h3><p>Sesame falafel on hummus with beetroot, chopped salad and pita.</p><button class="add" data-item="Falafel with hummus">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="Glossy chilli-glazed pieces with peppers in a white bowl" loading="lazy"><div><h3>Chilli-glazed crispy plate</h3><p>Wok-tossed with peppers and onion, finished with microgreens.</p><button class="add" data-item="Chilli-glazed crispy plate">Add to order</button></div></article><article class="dish" data-kind="plates"><img src="assets/img/lotus.jpg" width="620" height="465" alt="Glazed lotus root slices topped with sesame" loading="lazy"><div><h3>Crispy lotus root</h3><p>Thin lotus root rounds in a sticky glaze with sesame.</p><button class="add" data-item="Crispy lotus root">Add to order</button></div></article><article class="dish" data-kind="pizza"><img src="assets/img/pizza.jpg" width="820" height="615" alt="A pizza on a wooden board with a small Beige flag" loading="lazy"><div><h3>Wood board pizza</h3><p>Blistered crust and melted cheese, served with greens.</p><button class="add" data-item="Wood board pizza">Add to order</button></div></article></div>
+  <div class="grid"><article class="dish"><img src="assets/img/falafel.jpg" width="708" height="753" alt="The falafel plate with hummus, pita and a dark cocktail" loading="lazy"><div><h3>Falafel with hummus</h3><p>Sesame falafel on hummus with beetroot, chopped salad and pita.</p><button class="add" data-item="Falafel with hummus">Add to order</button></div></article><article class="dish"><img src="assets/img/chilli-plate.jpg" width="1206" height="923" alt="Glossy chilli-glazed pieces with peppers in a white bowl" loading="lazy"><div><h3>Chilli-glazed crispy plate</h3><p>Wok-tossed with peppers and onion, finished with microgreens.</p><button class="add" data-item="Chilli-glazed crispy plate">Add to order</button></div></article><article class="dish"><img src="assets/img/pizza.jpg" width="820" height="615" alt="A pizza on a wooden board with a small Beige flag" loading="lazy"><div><h3>Wood board pizza</h3><p>Blistered crust and melted cheese, served with greens.</p><button class="add" data-item="Wood board pizza">Add to order</button></div></article><article class="dish"><img src="assets/img/grilled.jpg" width="550" height="400" alt="Grilled chicken with mash and broccoli on a grey plate" loading="lazy"><div><h3>Grilled chicken and greens</h3><p>Char-grilled chicken with mash, broccoli and vegetables.</p><button class="add" data-item="Grilled chicken and greens">Add to order</button></div></article></div>
 </section>
 
 <section class="order-band">
@@ -56,7 +74,7 @@
     <h2>Order your way</h2>
     <div class="ways">
       <div><h3>WhatsApp</h3><p>Add dishes, write a note and send your request to Beige in one message.</p><a class="btn light" href="menu.html">Build an order</a></div>
-      <div><h3>Zomato</h3><p>Open Beige's listing for the menu, table booking and current offers. Delivery depends on the listing.</p><a class="btn glass" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Open Zomato</a></div>
+      <div><h3>Zomato and Swiggy</h3><p>Open Beige's listing in the app for the menu, offers and booking.</p><a class="btn glass" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" data-order>Order now</a></div>
       <div><h3>Phone</h3><p>Speak to the team about today's menu, groups and celebrations.</p><a class="btn glass" href="tel:+919187057003">Call Beige</a></div>
     </div>
   </div>
@@ -78,7 +96,7 @@
     <div><h2>Follow and order</h2><p><a href="https://www.instagram.com/beigebangalore/">Instagram</a><br><a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Zomato</a></p></div>
     <div><h2>This project</h2><p>Student developer<br><a href="tel:+919405849774">+91 94058 49774</a></p></div>
   </div>
-  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Dish and drink names describe the photographs and may differ from the menu. Details checked on 8 December 2026.</p>
+  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Food names describe the photographs. Cocktail names and descriptions follow a menu listing and may change. Details checked on 8 December 2026.</p>
 </footer>
 <button class="cart-btn" id="cartOpen" hidden>Your order <span id="count">0</span></button>
 <dialog id="cart" aria-labelledby="cartTitle">
@@ -97,6 +115,17 @@
     <a class="btn line" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener">Continue on Zomato</a>
     <p class="small">This writes your request; you press send in WhatsApp. It is not a confirmed order. Beige confirms price and availability. Items are not carried over to Zomato.</p>
   </form>
+</dialog>
+<p class="concept">Student concept, not Beige's official site</p>
+<dialog id="chooser" aria-labelledby="chooseTitle">
+  <button class="x" data-close>Close</button>
+  <h2 id="chooseTitle">Order from Beige</h2>
+  <p>Zomato and Swiggy open in their app if you have it, or in your browser.</p>
+  <a class="choice" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener"><b>Zomato</b><span>Menu, offers and booking</span></a>
+  <a class="choice" href="https://www.swiggy.com/restaurants/beige-marathahalli-bangalore-1321868/dineout" target="_blank" rel="noopener"><b>Swiggy Dineout</b><span>Offers and bill payment</span></a>
+  <a class="choice" href="menu.html"><b>WhatsApp</b><span>Pick dishes and send your request</span></a>
+  <a class="choice" href="tel:+919187057003"><b>Call</b><span>+91 91870 57003</span></a>
+  <p class="small">Get the apps for Android: <a href="https://play.google.com/store/apps/details?id=com.application.zomato" target="_blank" rel="noopener">Zomato</a> or <a href="https://play.google.com/store/apps/details?id=in.swiggy.android" target="_blank" rel="noopener">Swiggy</a>. Whether delivery is offered depends on each listing.</p>
 </dialog>
 <script src="js/main.js"></script>
 </body>

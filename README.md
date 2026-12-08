@@ -7,7 +7,7 @@ Final web development project by Aayush Sonawane (226120042), BBA DBE, IIM Banga
 Static HTML, CSS and vanilla JavaScript. No build step.
 
 ## Pages
-index.html (home), about.html (space and gallery), menu.html (menu and ordering), visit.html (reservations and map)
+index.html (home), about.html (space and gallery), menu.html (food, cocktails and ordering), visit.html (reservations and map)
 
 ## Ordering
 Requests open in WhatsApp with a prefilled message; nothing is sent automatically. Zomato links open Beige's listing.
@@ -17,4 +17,4 @@ Requests open in WhatsApp with a prefilled message; nothing is sent automaticall
 - GitHub Pages: Settings, Pages, Deploy from a branch, main, / (root).
 
 ## Credits
-Photographs of Beige supplied by the student, used pending permission. Fonts: Marcellus and Figtree (OFL). Built with AI assistance (Claude).
+Photographs of Beige supplied by the student, including screenshots of posts by @beigebangalore, used pending permission. Cocktail list from a menu listing supplied by the student. Fonts: Marcellus and Figtree (OFL). Built with AI assistance (Claude).

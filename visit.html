@@ -8,20 +8,21 @@
 <meta name="description" content="Reserve a table at Beige, Marathahalli.">
 <title>Reserve and visit | Beige, student concept site</title>
 <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body class="">
+
 <a class="skip" href="#main">Skip to content</a>
-<p class="notice">Student concept by Aayush Sonawane, IIM Bangalore. Not Beige's official website.</p>
 <header class="top">
   <a class="name" href="index.html">BEIGE</a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">The space</a><a href="menu.html">Menu and order</a><a href="visit.html" aria-current="page">Reserve and visit</a></nav>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">The space</a><a href="menu.html">Menu and order</a><a href="visit.html" aria-current="page">Reserve and visit</a><a class="order-now" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" data-order>Order now</a></nav>
 </header>
 <main id="main">
 
 <section class="wrap lead"><h1>Save your table</h1><p>Send a request on WhatsApp or call. Your table is booked only when Beige confirms it.</p><p class="status" data-status></p></section>
 <section class="wrap book" id="book">
-  <div class="arch"><img src="assets/img/night-room.jpg" width="736" height="975" alt="Lamp-lit tables under the draped ceiling" loading="lazy"></div>
+  <div class="arch"><img src="assets/img/cave-bar.jpg" width="1180" height="1356" alt="Curved seating and the lit bar under a draped ceiling" loading="lazy"></div>
   <form id="reserve">
     <label>Your name<input name="who" required autocomplete="name"></label>
     <label>Guests<input name="guests" type="number" min="1" max="30" value="2" required></label>
@@ -52,7 +53,7 @@
     <div><h2>Follow and order</h2><p><a href="https://www.instagram.com/beigebangalore/">Instagram</a><br><a href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore">Zomato</a></p></div>
     <div><h2>This project</h2><p>Student developer<br><a href="tel:+919405849774">+91 94058 49774</a></p></div>
   </div>
-  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Dish and drink names describe the photographs and may differ from the menu. Details checked on 8 December 2026.</p>
+  <p class="small">Coursework, not run by Beige. Photographs are of Beige and are used pending the owner's permission. Food names describe the photographs. Cocktail names and descriptions follow a menu listing and may change. Details checked on 8 December 2026.</p>
 </footer>
 <button class="cart-btn" id="cartOpen" hidden>Your order <span id="count">0</span></button>
 <dialog id="cart" aria-labelledby="cartTitle">
@@ -71,6 +72,17 @@
     <a class="btn line" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener">Continue on Zomato</a>
     <p class="small">This writes your request; you press send in WhatsApp. It is not a confirmed order. Beige confirms price and availability. Items are not carried over to Zomato.</p>
   </form>
+</dialog>
+<p class="concept">Student concept, not Beige's official site</p>
+<dialog id="chooser" aria-labelledby="chooseTitle">
+  <button class="x" data-close>Close</button>
+  <h2 id="chooseTitle">Order from Beige</h2>
+  <p>Zomato and Swiggy open in their app if you have it, or in your browser.</p>
+  <a class="choice" href="https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore" target="_blank" rel="noopener"><b>Zomato</b><span>Menu, offers and booking</span></a>
+  <a class="choice" href="https://www.swiggy.com/restaurants/beige-marathahalli-bangalore-1321868/dineout" target="_blank" rel="noopener"><b>Swiggy Dineout</b><span>Offers and bill payment</span></a>
+  <a class="choice" href="menu.html"><b>WhatsApp</b><span>Pick dishes and send your request</span></a>
+  <a class="choice" href="tel:+919187057003"><b>Call</b><span>+91 91870 57003</span></a>
+  <p class="small">Get the apps for Android: <a href="https://play.google.com/store/apps/details?id=com.application.zomato" target="_blank" rel="noopener">Zomato</a> or <a href="https://play.google.com/store/apps/details?id=in.swiggy.android" target="_blank" rel="noopener">Swiggy</a>. Whether delivery is offered depends on each listing.</p>
 </dialog>
 <script src="js/main.js"></script>
 </body>

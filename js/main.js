@@ -96,3 +96,91 @@ if (light) {
   }));
   light.addEventListener('click', e => { if (e.target.tagName !== 'IMG') light.close(); });
 }
+
+// ---- 3D motion ----
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Cards lean toward the pointer (mouse only)
+function lean(area, target, ax, ay, max, rest = 0) {
+  area.addEventListener('pointermove', e => {
+    if (calm || e.pointerType !== 'mouse') return;
+    const r = area.getBoundingClientRect();
+    target.style.setProperty(ay, `${((e.clientX - r.left) / r.width - .5) * max * 2}deg`);
+    target.style.setProperty(ax, `${(.5 - (e.clientY - r.top) / r.height) * max}deg`);
+  });
+  area.addEventListener('pointerleave', () => { target.style.setProperty(ax, '0deg'); target.style.setProperty(ay, `${rest}deg`); });
+}
+$$('.dish, .chapter .arch').forEach(el => lean(el, el, '--tx', '--ty', 6));
+
+// Photo ring: turns slowly, can be dragged, stepped or paused
+const view = $('[data-ring]');
+if (view) {
+  const ring = view.querySelector('.ring'), pause = $('[data-pause]');
+  let angle = 0, goal = null, dragX = null, paused = calm, visible = false, last = 0;
+  const label = () => { pause.textContent = paused ? 'Play' : 'Pause'; pause.setAttribute('aria-pressed', paused); };
+  label();
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(view);
+  view.addEventListener('pointerdown', e => { dragX = e.clientX; goal = null; view.setPointerCapture(e.pointerId); });
+  view.addEventListener('pointermove', e => { if (dragX !== null) { angle += (e.clientX - dragX) * .25; dragX = e.clientX; } });
+  ['pointerup', 'pointercancel'].forEach(t => view.addEventListener(t, () => dragX = null));
+  $$('[data-turn]').forEach(b => b.addEventListener('click', () => {
+    paused = true; label();
+    goal = (Math.round((goal ?? angle) / 45) - Number(b.dataset.turn)) * 45;
+  }));
+  pause.addEventListener('click', () => { paused = !paused; goal = null; label(); });
+  requestAnimationFrame(function tick(t) {
+    const dt = Math.min(t - last, 50); last = t;
+    if (goal !== null) { angle += calm ? goal - angle : (goal - angle) * .12; if (Math.abs(goal - angle) < .1) { angle = goal; goal = null; } }
+    else if (!paused && visible && dragX === null) angle += dt * .006;
+    ring.style.setProperty('--spin', `${angle}deg`);
+    requestAnimationFrame(tick);
+  });
+}
+
+// ---- opening animation: once per visit ----
+const splash = $('#splash');
+if (splash && document.documentElement.classList.contains('show-intro')) {
+  try { sessionStorage.setItem('beige-intro', '1'); } catch {}
+  const done = () => splash.remove();
+  const timer = setTimeout(done, 3600);
+  $('#skip').addEventListener('click', () => { clearTimeout(timer); done(); document.documentElement.classList.remove('show-intro'); });
+}
+
+// ---- order chooser ----
+const chooser = $('#chooser');
+$$('[data-order]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); chooser.showModal(); }));
+chooser.addEventListener('click', e => { if (e.target === chooser || e.target.closest('[data-close]')) chooser.close(); });
+
+// ---- appear on scroll ----
+if (!calm && 'IntersectionObserver' in window) {
+  const seen = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+  }), { threshold: .12 });
+  $$('.intro p, .chapter > div, .head, .dish, .ways > div, .visit-row > *, .three > div, .shot, .lead > *, .book > *').forEach(el => {
+    el.classList.add('reveal');
+    el.style.setProperty('--wait', `${([...el.parentElement.children].indexOf(el) % 4) * .1}s`);
+    seen.observe(el);
+  });
+}
+
+// ---- cursor lamp light, hero depth and scroll progress ----
+const bar = Object.assign(document.createElement('div'), { className: 'progress' });
+document.body.append(bar);
+addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+}, { passive: true });
+if (!calm && matchMedia('(pointer: fine)').matches) {
+  const lamp = Object.assign(document.createElement('div'), { className: 'lamp' });
+  document.body.append(lamp);
+  const bg = $('.hero-bg img');
+  addEventListener('pointermove', e => {
+    lamp.classList.add('on');
+    lamp.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+    if (bg) {
+      bg.style.setProperty('--px', `${(.5 - e.clientX / innerWidth) * 18}px`);
+      bg.style.setProperty('--py', `${(.5 - e.clientY / innerHeight) * 12}px`);
+    }
+  }, { passive: true });
+  document.addEventListener('pointerleave', () => lamp.classList.remove('on'));
+}
